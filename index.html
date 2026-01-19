@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>待办清单</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>待办清单</h1>
+            <p class="subtitle">保持简单，专注当下</p>
+        </header>
+        
+        <div class="input-section">
+            <input 
+                type="text" 
+                id="todoInput" 
+                placeholder="添加新任务..."
+                autocomplete="off"
+            >
+            <select id="prioritySelect" class="priority-select" aria-label="选择优先级">
+                <option value="normal" selected>普通</option>
+                <option value="high">重要</option>
+                <option value="urgent">紧急</option>
+            </select>
+            <button id="addBtn" class="add-btn">添加</button>
+        </div>
+        
+        <ul id="todoList" class="todo-list">
+            <!-- 待办项将动态添加到这里 -->
+        </ul>
+        
+        <div class="footer">
+            <span id="todoCount">0 个任务</span>
+            <button id="clearCompletedBtn" class="link-btn" type="button">清除已完成</button>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
+
